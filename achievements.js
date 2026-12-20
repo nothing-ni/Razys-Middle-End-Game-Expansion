@@ -64,7 +64,7 @@ window.JRM_EGE_Modules = window.JRM_EGE_Modules || {};
     makeJrmAchievement(
       "Oddly Specific",
       "Have <b>437 or more cookies</b> in your bank.<q>Really? This mod likes the number 437?</q>",
-      [0, 2],
+      [2, 0],
       "normal",
       500000.640,
       ccSheet
@@ -73,7 +73,7 @@ window.JRM_EGE_Modules = window.JRM_EGE_Modules || {};
     makeJrmAchievement(
       "Cursed Fever",
       "Get a <b>Cursed Finger</b> effect. <q>If ya' symptoms persist, consult your doctor.</q>",
-      [2, 1],
+      [1, 2],
       "normal",
       19990.596,
       ccSheet
@@ -97,6 +97,15 @@ window.JRM_EGE_Modules = window.JRM_EGE_Modules || {};
       ccSheet
     )
 
+    makeJrmAchievement(
+      "Click Maniac",
+      "Click the <b>big cookie 50000 times.</b><q>Really? Give that cursor some rest, you maniac.</q>",
+      [0, 1],
+      "normal",
+      1050.033,
+      ccSheet
+    )
+
     //without ccSheet
     makeJrmAchievement(
       "Breaking News!",
@@ -106,7 +115,34 @@ window.JRM_EGE_Modules = window.JRM_EGE_Modules || {};
       11000.539,
     )
 
-    
+    //shadow achievements
+    //with ccSheet
+    makeJrmAchievement(
+      "A Really Good Reader",
+      "Click the <b>news ticker 500 times.</b><q>youtube forever, youtube now, youtube then, youtube you</q>",
+      [0, 2],
+      "shadow",
+      61615.464,
+      ccSheet
+    )
+
+    makeJrmAchievement(
+      "Speed Baking IV",
+      "Bake <b>1 million cookies</b> in <b>6m 50s.</b><q>By the way, this is the time of the <b>world record</b> of <b>Speed Baking, Golden Cookies & No Auto Clicking</b>.</q>",
+      [0, 1],
+      "shadow",
+      30600.096,
+      ccSheet
+    )
+
+    makeJrmAchievement(
+      "Speed Baking V",
+      "Bake <b>1 million cookies</b> in <b>4m 05s.</b><q>Literally the <b>World Record</b> for <b>Golden Cookies & Auto Clickers.</b></q>",
+      [1, 0],
+      "shadow",
+      30600.097,
+      ccSheet
+    )
 
     // Also wipe custom achievements when the player does a Hard Reset (Wipe Save)
     if (!Game._jrmHardResetHooked && typeof Game.HardReset === 'function') {
